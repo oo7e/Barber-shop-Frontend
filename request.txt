@@ -1,0 +1,56 @@
+Business : 
+Name : Sharq Barber
+Owner : Dilnoza
+Business type : Barbershop
+
+Website actions :
+1. See the services and prices.
+2. Pick a barber.
+3. Pick a time.
+4. Book.
+
+Services : 
+1. Haircut - 60k sum - 40 minutes
+2. Beard trim - 40 k sum - 20 minutes
+3. Haircut + beard - 90k sum - 1 hour
+4. Kids' cut - 40k sum - 30 minutes
+
+Barbers :
+1. Rustam
+2. Jasur
+3. Azizbek
+
+Open hours : 
+opening - 10 am
+closing - 9 pm
+
+Website Design :
+
+Colors : 
+Black
+Gold
+
+Design :
+Classy
+Dark
+Clean
+Mobile-friendly
+
+Additional needs:
+Admin panel to see all the bookings.
+
+claude notes:
+
+Step-by-step : 
+
+Frontend
+Do the frontend part with mock data. make a page with three parts:
+1. Hero with the shop name
+2. Services list with the prices
+3. Booking form with service, barber, date and time. 
+
+current progress:
+
+everything is going great. the next course of action is:
+1. start scripting the mock data and apply it to the frontend.
+2. use that mock data while doing the select option and other parts of the 3rd section of our page - the booking form

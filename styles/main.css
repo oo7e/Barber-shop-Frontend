@@ -1,0 +1,246 @@
+/* generic container */
+
+.container {
+    width: min( 100% - 2rem, 1200px );
+    margin-inline: auto;
+}
+
+/* header and navbar part */
+
+.header {
+    width: 100%;
+    background-color: var(--bg-surface);
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 72px;
+}
+
+.nav-list {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.nav-list a {
+    display: inline-block;
+    padding-block: 0.5rem;
+    color: var(--text-primary);
+    transition: color 0.2s ease;
+}
+
+.nav-list a:hover,
+.nav-list a:focus-visible {
+    color: var(--accent-gold-hover);
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--accent-gold);
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* HERO SECTION */
+
+.hero {
+    padding-block: clamp(4rem, 10vw, 8rem); /* definitely gonna look this up later */
+    background-color: var(--bg-primary);
+}
+
+.hero .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3rem;
+}
+
+.hero__content {
+    flex: 1;
+    min-width: 560px;
+}
+
+.hero__eyebrow {
+    display: inline-block;
+    margin-bottom: 1.25rem;
+
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+
+    color: var(--text-muted);
+}
+
+.hero__title {
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: -0.04em;
+
+    color: var(--text-primary);
+    text-transform: capitalize;
+}
+
+.hero__title__accent {
+    color: var(--accent-gold);
+}
+
+.hero__title__joint {
+    text-transform: none;
+}
+
+.hero__description {
+    max-width: 480px;
+    margin-top: 1.5rem;
+
+    font-size: 1.125rem;
+    line-height: 1.7;
+    color: var(--text-muted);
+}
+
+.hero__actions {
+    margin-top: 2rem;
+}
+
+/* generic button */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0.675rem 1.5rem;
+    border-radius: 8px;
+
+    font-weight: 600;
+    text-decoration: none;
+
+    transition: all 0.2s ease;
+}
+
+.btn-primary {
+    color: var(--bg-primary);
+    background-color: var(--accent-gold);
+}
+
+.btn:hover,
+.btn:focus-visible {
+    transform: translateX(8px);
+    background-color: var(--accent-gold-hover);
+}
+
+/* visual part (img) */
+
+.hero__visual {
+    flex: 1;
+    min-width: 0;
+}
+
+.hero__visual img {
+    width: 100%;
+    aspect-ratio: 5 / 4;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+/* pricing section */
+
+.pricing {
+    padding-block: clamp(4rem, 10vw, 8rem);
+    background-color: var(--bg-primary);
+}
+
+.pricing .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 1rem;
+}
+
+.pricing__card {
+    /* flex: 1, 1, 400px; */
+    width: 400px;
+    height: auto;
+
+    background-color: var(--bg-surface);
+
+    padding: 1.5rem;
+    border-radius: 16px;
+}
+
+/* .pricing__card:hover {
+    box-shadow: 0 0 5px var(--accent-gold-hover);
+} */
+
+.pricing__title {
+    font-size: clamp(0.75rem, 1.5vw, 2rem);
+    font-weight: 700;
+
+    color: var(--text-primary);
+}
+
+.pricing__description,
+.pricing__price__description {
+    font-size: clamp(1rem, 1.125rem, 2rem);
+    font-weight: 400;
+
+    color: var(--text-muted);
+}
+
+.pricing__description {
+    display: inline-block;
+    min-height: 5rem;
+}
+
+.pricing__price__box {
+    margin-top: 8rem;
+}
+
+.pricing__price {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.5rem;
+
+    font-size: clamp(0.5rem, 2wv, 1.5rem);
+    font-weight: 400;
+
+    color: var(--text-primary);
+}
+
+.pricing__price__number {
+    font-size: clamp(1.5rem, 5vw, 2.5rem);
+    font-weight: 700;
+
+    color: var(--accent-gold);
+}
+
+.btn-full {
+    width: 100%;
+
+    background-color: var(--bg-surface);
+    color: var(--accent-gold);
+    border: 2px solid var(--accent-gold);
+
+}
+
+.pricing__card .btn-full {
+    margin-top: 5rem;
+}
+
+.btn-full:hover,
+.btn-full:focus-visible {
+    background-color: var(--accent-gold-hover);
+    color: var(--bg-primary);
+    border: 2px solid transparent;
+    transform: none;
+}

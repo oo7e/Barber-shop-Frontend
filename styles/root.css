@@ -1,0 +1,9 @@
+:root {
+  --bg-primary: #0F0F11; /* main bg */
+  --bg-surface: #1A1A1E; /* cards */
+  --accent-gold: #D4AF37; /* accent. CTA */
+  --accent-gold-hover: #F1D06E; /* accent when hovered */
+  --text-primary: #F5F5F7; /* header and main body */
+  --text-muted: #9E9EA4; /* subtitles, placeholder */
+  --border-subtle: rgba(212, 175, 55, 0.2); /* borders ig */
+}
