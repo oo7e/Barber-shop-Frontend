@@ -1,0 +1,3 @@
+function formatPrice(price) {
+    return new Intl.NumberFormat("uz-UZ").format(price)
+}
