@@ -33,6 +33,7 @@
     padding-block: 0.5rem;
     color: var(--text-primary);
     transition: color 0.2s ease;
+    font-family: poppins-light, sans-serif;
 }
 
 .nav-list a:hover,
@@ -86,6 +87,8 @@
 .hero__title {
     font-size: clamp(2.5rem, 5vw, 4.5rem);
     font-weight: 800;
+    font-family: poppins-bold, sans-serif;
+
     line-height: 1.05;
     letter-spacing: -0.04em;
 
@@ -106,7 +109,9 @@
     margin-top: 1.5rem;
 
     font-size: 1.125rem;
+    font-family: poppins-light, sans-serif;
     line-height: 1.7;
+
     color: var(--text-muted);
 }
 
@@ -122,7 +127,7 @@
     justify-content: center;
 
     padding: 0.675rem 1.5rem;
-    border-radius: 8px;
+    border-radius: 4px;
 
     font-weight: 600;
     text-decoration: none;
@@ -131,14 +136,24 @@
 }
 
 .btn-primary {
-    color: var(--bg-primary);
-    background-color: var(--accent-gold);
+    color: var(--accent-gold);
+    background-color: var(--bg-surface);
+    border: 2px solid var(--accent-gold);
+}
+
+.btn-full {
+    width: 100%;
+
+    color: var(--accent-gold);
+    background-color: var(--bg-surface);
+    border: 2px solid var(--accent-gold);
 }
 
 .btn:hover,
 .btn:focus-visible {
-    transform: translateX(8px);
     background-color: var(--accent-gold-hover);
+    color: var(--bg-primary);
+    border: 2px solid transparent;
 }
 
 /* visual part (img) */
@@ -152,7 +167,7 @@
     width: 100%;
     aspect-ratio: 5 / 4;
     object-fit: cover;
-    border-radius: 16px;
+    border-radius: 8px;
 }
 
 /* pricing section */
@@ -177,7 +192,7 @@
     background-color: var(--bg-surface);
 
     padding: 1.5rem;
-    border-radius: 16px;
+    border-radius: 8px;
 }
 
 /* .pricing__card:hover {
@@ -187,6 +202,7 @@
 .pricing__title {
     font-size: clamp(0.75rem, 1.5vw, 2rem);
     font-weight: 700;
+    font-family: poppins-bold, sans-serif;
 
     color: var(--text-primary);
 }
@@ -195,6 +211,7 @@
 .pricing__price__description {
     font-size: clamp(1rem, 1.125rem, 2rem);
     font-weight: 400;
+    font-family: poppins-light, sans-serif;
 
     color: var(--text-muted);
 }
@@ -226,25 +243,8 @@
     color: var(--accent-gold);
 }
 
-.btn-full {
-    width: 100%;
-
-    background-color: var(--bg-surface);
-    color: var(--accent-gold);
-    border: 2px solid var(--accent-gold);
-
-}
-
 .pricing__card .btn-full {
     margin-top: 5rem;
-}
-
-.btn-full:hover,
-.btn-full:focus-visible {
-    background-color: var(--accent-gold-hover);
-    color: var(--bg-primary);
-    border: 2px solid transparent;
-    transform: none;
 }
 
 /* BOOKING SECTION */
@@ -267,7 +267,7 @@
     background-color: var(--bg-surface);
 
     padding: 1.5rem;
-    border-radius: 16px;
+    border-radius: 8px;
 }
 
 .booking__title {
@@ -285,44 +285,57 @@
     flex-direction: column;
     gap: 2rem;
 }
-.booking__select,
-.booking__date,
-.booking__time,
-.booking__submit {
+
+.booking__form__divider .booking__form__wrapper {
+    width: 100%;
+}
+
+.booking__form input,
+.booking__form select,
+.booking__form button {
     width: 100%;
     height: 50px;
 
-    font-size: clamp(0.75rem, 1.5vw, 2rem);
+    font-size: clamp(0.75rem, 1.2vw, 2rem);
     font-weight: 700;
 
     color: var(--text-primary);
     background-color: var(--bg-surface);
 
     border: 2px solid var(--accent-gold);
+    border-radius: 4px;
 
-    padding: 0.675rem 1.5rem;
-    border-radius: 8px;
+    padding: 0.675rem 1rem;
+
     text-decoration: none;
+    outline: none;
+}
+
+.booking__form input:hover,
+.booking__form input:focus-visible,
+.booking__form select:hover
+.booking__form select:focus-visible,
+.booking__form button:hover,
+.booking__form button:focus-visible {
+    border: 2px solid var(--accent-gold-hover);
 }
 
 .booking__submit {
     margin-top: 2rem;
     line-height: 100%;
-}
-
-.booking__select:hover,
-.booking__select:focus-visible {
-    border: 2px solid var(--accent-gold-hover);
+    text-align: center;
 }
 
 .booking__option {
-    font-size: clamp(0.75rem, 1.5vw, 2rem);
+    font-size: clamp(0.75rem, 1.2vw, 2rem);
     font-weight: 600;
+    text-align: center;
 }
 
 .booking__form label {
-    font-size: clamp(0.75rem, 1.2vw, 2rem);
+    font-size: clamp(0.75rem, 1.1vw, 2rem);
     font-weight: 700;
+    font-family: poppins-light, sans-serif;
 
     color: var(--text-muted);
 }
@@ -331,6 +344,33 @@
     display: flex;
     flex-direction: column;
     gap: 0.5rem;
+}
+
+.booking__form__divider {
+    width: 100%;
+    height: auto;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+}
+
+.booking__form__warning {
+    font-size: clamp(0.75rem, 1.2vw, 2rem);
+    font-weight: 100;
+    color: var(--text-muted);
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type=number] {
+  -moz-appearance: textfield;
+  appearance: textfield;
 }
 
 /* FOOTER */ 
@@ -342,18 +382,20 @@
 
 .footer .container {
     display: flex;
-    justify-content: space-evenly;
+    justify-content: center;
     align-items: start;
+    gap: 5rem;
 }
 
 .footer__col {
-    max-width: 300px;
-    width: 100%;
+    max-width: 400px;
+    width: fit-content ;
     height: auto;
 
     display: flex;
     flex-direction: column;
     gap: 0.5rem;
+
 }
 
 .footer__col__title {
@@ -366,16 +408,46 @@
 .footer__col__item {
     font-size: 0.75rem, 1.5vw, 1.5rem;
     font-weight: 400;
+    font-family: poppins-light, sans-serif;
 
     color: var(--text-muted);
 }
 
 a.footer__col__item {
     display: block;
-    width: min-content;
+    width: fit-content;
 }
 
 a.footer__col__item:hover, 
 a.footer__col__item:focus-visible {
     color: var(--accent-gold);
+}
+
+/* ========================================== FOR THE POLICY PAGE ========================================== */
+
+/* POLICY LIST SECTION */
+
+.policy {
+    padding-block: clamp(4rem, 10vw, 8rem);
+    background-color: var(--bg-primary);
+}
+
+.policy__title {
+    display: inline-block;
+    font-size: clamp(1.5rem, 2vw, 2.5rem);
+    font-weight: 800;
+
+    color: var(--text-primary);
+    margin-bottom: 2rem;
+}
+
+.policy__list {
+    font-size: 0.75rem, 1.5vw, 1.5rem;
+    font-weight: 400;
+    font-family: poppins-light, sans-serif;
+
+    color: var(--text-muted);
+
+    list-style: decimal inside;
+    color: var(--text-muted);
 }

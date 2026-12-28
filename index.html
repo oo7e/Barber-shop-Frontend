@@ -38,16 +38,16 @@
             <div class="container">
 
                 <div class="hero__content">
-                    <span class="hero__eyebrow">andijonda top 100.</span>
+                    <span class="hero__eyebrow">Andijon markazidagi sartaroshxona</span>
 
                     <h1 class="hero__title">
-                        Tez, Ishonchli <span class="hero__title__joint">va</span>
-                        <span class="hero__title__accent">Arzon</span>.
+                        <!-- Tez, Ishonchli <span class="hero__title__joint">va</span>
+                        <span class="hero__title__accent">Arzon</span>. -->
+                        Navbatsiz, <span class="hero__title__accent">aniq</span> vaqtda.
                     </h1>
 
                     <p class="hero__description">
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda et consectetur libero natus
-                        nemo amet?
+                        Sartaroshingiz va o'zingizga qulay vaqtni tanlang. Qo'ng'iroq va kutishlarsiz, bir daqiqada yoziling.
                     </p>
 
                     <div class="hero__actions">
@@ -80,30 +80,55 @@
                     <h2 class="booking__title">Buyurtma berish</h2>
                     <form action="#">
                         <div class="booking__form">
-                            <div class="booking__form__wrapper">
-                                <label for="booking__select--services">Servis turini tanlang</label>
-                                <select class="booking__select booking__select--services"
-                                    id="booking__select--services">
-                                </select>
+                            <div class="booking__form__divider">
+                                <div class="booking__form__wrapper">
+                                    <label for="booking__first__name">Ism*</label>
+                                    <input type="text" class="booking__first__name" id="booking__first__name" required
+                                        minlength="2" maxlength="25">
+                                </div>
+                                <div class="booking__form__wrapper">
+                                    <label for="booking__phone__number">Telefon raqam*</label>
+                                    <input type="number" class="booking__phone__number" id="booking__phone__number"
+                                        required>
+                                </div>
                             </div>
 
-                            <div class="booking__form__wrapper">
-                                <label for="booking__select--barber">Sartaroshni tanlang</label>
-                                <select class="booking__select booking__select--barber" id="booking__select--barber">
-                                </select>
+                            <div class="booking__form__divider">
+                                <div class="booking__form__wrapper">
+                                    <label for="booking__select--services">Servis turini tanlang*</label>
+                                    <select class="booking__select booking__select--services"
+                                        id="booking__select--services" required>
+                                        <option value="" selected hidden></option>
+                                    </select>
+                                </div>
+
+                                <div class="booking__form__wrapper">
+                                    <label for="booking__select--barber">Sartaroshni tanlang*</label>
+                                    <select class="booking__select booking__select--barber" id="booking__select--barber"
+                                        required>
+                                        <option value="" selected hidden></option>
+                                    </select>
+                                </div>
                             </div>
 
-                            <div class="booking__form__wrapper">
-                                <label for="booking__date">Kunni tanlang</label>
-                                <input type="date" class="booking__date" id="booking__date">
+                            <div class="booking__form__divider">
+                                <div class="booking__form__wrapper">
+                                    <label for="booking__date">Kunni tanlang*</label>
+                                    <input type="date" class="booking__date" id="booking__date" required>
+                                </div>
+
+                                <div class="booking__form__wrapper">
+                                    <label for="booking__select--time">Vaqtni tanlang*</label>
+                                    <select class="booking__select booking__select--time" id="booking__select--time"
+                                        required>
+                                        <option value="" selected hidden></option>
+                                    </select>
+                                </div>
                             </div>
 
-                            <div class="booking__form__wrapper">
-                                <label for="booking__time">Vaqtni tanlang</label>
-                                <input type="time" class="booking__time" id="booking__time">
-                            </div>
+                            <!-- <p class="booking__form__warning">* - majburiy</p> -->
 
-                            <button class="booking__submit btn-full">Buyurtma berish</button>
+                            <button class="booking__submit btn btn-full">Buyurtma berish</button>
                         </div>
                     </form>
                 </div>
@@ -122,19 +147,17 @@
             </div>
 
             <div class="footer__contact footer__col">
-                <span class="footer__col__title">Bizning Do'kon</span>
+                <span class="footer__col__title">Bizning sartaroshxona</span>
 
-                <span class="footer__col__item">Lorem ipsum dolor sit.</span>
-                <span class="footer__col__item">Lorem, ipsum.</span>
-                <span class="footer__col__item">Lorem, ipsum.</span>
-                <span class="footer__col__item">Lorem, ipsum.</span>
+                <span class="footer__col__item">Andijon shahri, markaz; Har kuni 10:00 – 21:00; +998 90 000 00 00;</span>
+                <span class="footer__col__item">Telegram: @sharqbarber</span>
+                <span class="footer__col__item">Instagram: @sharqbarber</span>
             </div>
 
             <div class="footer__policy footer__col">
-                <span class="footer__col__title">Policy</span>
+                <span class="footer__col__title">Foydalanish</span>
 
-                <span class="footer__col__item">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Obcaecati neque, reprehenderit totam dolor minus nobis?</span>
-                <span class="footer__col__item">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Obcaecati neque, reprehenderit totam dolor minus nobis?</span>
+                <a href="./pages/policy.html" class="footer__col__item">Foydalanish qoidalari</a>
             </div>
         </div>
 

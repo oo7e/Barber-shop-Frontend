@@ -7,3 +7,18 @@
   --text-muted: #9E9EA4; /* subtitles, placeholder */
   --border-subtle: rgba(212, 175, 55, 0.2); /* borders ig */
 }
+
+@font-face {
+  font-family: poppins-regular;
+  src: url(../src/fonts/Poppins-Black.ttf);
+}
+
+@font-face {
+  font-family: poppins-light;
+  src: url(../src/fonts/Poppins-ExtraLight.ttf);
+}
+
+@font-face {
+  font-family: poppins-bold;
+  src: url(../src/fonts/Poppins-Black.ttf);
+}

@@ -1,7 +1,8 @@
 let pricingContainer = document.querySelector(".pricing .container")
 let bookingSelectServicesContainer = document.querySelector(".booking__select--services")
 let bookingSelectBarberContainer = document.querySelector(".booking__select--barber")
-// pricingContainer.innerHTML = ``
+let bookingSelectTimeContainer = document.querySelector(".booking__select--time")
+let bookingSubmitContainer = document.querySelector(".booking__submit")
 
 // rendering pricing cards in HTML
 
@@ -34,7 +35,7 @@ let bookingServicesOption = services.map( services => {
     `
 } )
 
-bookingSelectServicesContainer.innerHTML = bookingServicesOption.join("")
+bookingSelectServicesContainer.innerHTML += bookingServicesOption.join("")
 
 let bookingBarberOption = staff.map( employee => {
     return `
@@ -42,4 +43,19 @@ let bookingBarberOption = staff.map( employee => {
     `
 } )
 
-bookingSelectBarberContainer.innerHTML = bookingBarberOption.join("")
+bookingSelectBarberContainer.innerHTML += bookingBarberOption.join("")
+
+let bookingTimeOption = workHours.map( hour => {
+    return `
+    <option value="time_is_${hour}" class="booking__option">${hour}:00</option>
+    `
+})
+
+bookingSelectTimeContainer.innerHTML += bookingTimeOption.join("")
+
+
+
+
+// Submit handler
+
+console.log(bookingSubmitContainer);

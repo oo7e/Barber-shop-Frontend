@@ -51,6 +51,9 @@ Do the frontend part with mock data. make a page with three parts:
 
 current progress:
 
-everything is going great. the next course of action is:
-1. start scripting the mock data and apply it to the frontend.
-2. use that mock data while doing the select option and other parts of the 3rd section of our page - the booking form
+Todo-list:
+1. block past dates in the date picker in the booking form
+2. replace lorem text with real text [done]
+3. when someone click a specific service's booking btn, preselect that service in the form => Learn URLSearchParams
+
+4. RSP (later)
