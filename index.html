@@ -9,6 +9,7 @@
     <link rel="stylesheet" href="./styles/reset.css">
     <link rel="stylesheet" href="./styles/main.css">
 </head>
+
 <body>
 
     <!-- HEADER -->
@@ -20,12 +21,12 @@
                 <ul class="nav-list">
                     <li><a href="#home">Asosiy</a></li>
                     <li><a href="#pricing">Xizmatlar</a></li>
-                    <li><a href="#">Buyurtma</a></li>
+                    <li><a href="#booking">Buyurtma</a></li>
                 </ul>
             </nav>
 
             <div class="header-actions">
-                <a href="#" class="btn btn-primary">Buyurtma</a>
+                <a href="#booking" class="btn btn-primary">Buyurtma</a>
             </div>
         </div>
     </header>
@@ -50,7 +51,7 @@
                     </p>
 
                     <div class="hero__actions">
-                        <a href="#" class="btn btn-primary">
+                        <a href="#booking" class="btn btn-primary">
                             Buyurtma
                         </a>
                     </div>
@@ -67,37 +68,81 @@
 
         <section class="pricing" id="pricing">
             <div class="container">
-                
+
             </div>
         </section>
 
-        <section class="booking">
+        <!-- BOOKING FORM SECTION -->
+
+        <section class="booking" id="booking">
             <div class="container">
                 <div class="booking__card">
                     <h2 class="booking__title">Buyurtma berish</h2>
                     <form action="#">
-                        <select class="booking__select booking__select--services">
+                        <div class="booking__form">
+                            <div class="booking__form__wrapper">
+                                <label for="booking__select--services">Servis turini tanlang</label>
+                                <select class="booking__select booking__select--services"
+                                    id="booking__select--services">
+                                </select>
+                            </div>
 
-                        </select>
+                            <div class="booking__form__wrapper">
+                                <label for="booking__select--barber">Sartaroshni tanlang</label>
+                                <select class="booking__select booking__select--barber" id="booking__select--barber">
+                                </select>
+                            </div>
 
-                        <select class="booking__select booking__select--barber">
-                            
-                        </select>
+                            <div class="booking__form__wrapper">
+                                <label for="booking__date">Kunni tanlang</label>
+                                <input type="date" class="booking__date" id="booking__date">
+                            </div>
 
-                        <input type="date">
-                        <input type="time">
+                            <div class="booking__form__wrapper">
+                                <label for="booking__time">Vaqtni tanlang</label>
+                                <input type="time" class="booking__time" id="booking__time">
+                            </div>
 
-
-
-
+                            <button class="booking__submit btn-full">Buyurtma berish</button>
+                        </div>
                     </form>
                 </div>
             </div>
         </section>
     </main>
 
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__nav footer__col">
+                <span class="footer__col__title">Navigatsiya</span>
+
+                <a href="#home" class="footer__col__item">Asosiy</a>
+                <a href="#pricing" class="footer__col__item">Xizmatlar</a>
+                <a href="#booking" class="footer__col__item">Buyurtma</a>
+            </div>
+
+            <div class="footer__contact footer__col">
+                <span class="footer__col__title">Bizning Do'kon</span>
+
+                <span class="footer__col__item">Lorem ipsum dolor sit.</span>
+                <span class="footer__col__item">Lorem, ipsum.</span>
+                <span class="footer__col__item">Lorem, ipsum.</span>
+                <span class="footer__col__item">Lorem, ipsum.</span>
+            </div>
+
+            <div class="footer__policy footer__col">
+                <span class="footer__col__title">Policy</span>
+
+                <span class="footer__col__item">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Obcaecati neque, reprehenderit totam dolor minus nobis?</span>
+                <span class="footer__col__item">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Obcaecati neque, reprehenderit totam dolor minus nobis?</span>
+            </div>
+        </div>
+
+    </footer>
+
     <script src="./js/data.js"></script>
     <script src="./js/functions.js"></script>
     <script src="./js/index.js"></script>
 </body>
+
 </html>

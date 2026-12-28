@@ -19,7 +19,7 @@ let pricingCard = services.map( services => {
                     </div>
                     <span class="pricing__price__description">${services.time} daqiqa</span>
 
-                    <a href="#" class="btn btn-full">Buyurtma</a>
+                    <a href="#booking" class="btn btn-full">Buyurtma</a>
                 </div>
     `
 } )
